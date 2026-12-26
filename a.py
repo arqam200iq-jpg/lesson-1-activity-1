@@ -1,40 +1,31 @@
-temprature=int(input("enter todays temparature in celcius"))
-if temprature<20:
-   outfit="jacket"
-   print("it is cold today")
-   print("wear a",outfit)
+print("=========SMART SCHOOL DAY PLANNER==========")
+print("answer 3 quick questions and i will plan your day")
+day=input("what day is it (monday to sunday)")
+weather=input("what is the weather (sunny,rainy,cloudy)")
+homework=input("is your homework done(yes/no)")
+print()
+print("your plan for",day,"is")
+if day in ("saturday","sunday"):
+    print("day type is weekend enjoy your free time")
+elif day=="monday":
+   print("day type first day of the week")
+elif day=="tuesday":
+   print("day type first day of the week")
+elif day=="wednesday":
+   print("day type first day of the week")
+elif day=="thursday":
+   print("day type first day of the week")
+elif day=="friday":
+   print("day type first day of the week")
 else:
-   outfit="t-shirt"
-   print("it is warm today")
-   print("wear a",outfit)
+   print("not a proper day has been entered")
+if weather=="sunny" and homework=="yes":
+   print(" you may go to the park")
+elif weather=="rainy" or weather=="cloudy":
+    print("please take your umbrella")
+elif not (homework=="yes"):
+   print("please finish your home work")
+else:
+   print("go ahead and plan your day")
+
    
-is_raining=input("is it raining today?(yes/no)") 
-if is_raining=="yes":
-   print("bring an umbrella")
-wind_speed=int(input("enter the wind speed in kilometer per hour"))
-if wind_speed>30:
-   needs_windbreaker="yes"
-   print("it is windy today")
-   print("wear a wind breaker over your",outfit)
-else:
-   needs_windbreaker="no"
-   print("it is calm today")
-   print("no  wind breaker over your",outfit)
-has_puddles=input("are there puddles in the ground?yes/no")
-if has_puddles=="yes":
-   shoes="boots"
-   print("the ground the is wet")
-   print("wear",shoes)
-else:
-   shoes="sneakers"
-   print("the ground the is dry")
-   print("wear",shoes)
-print("")
-print("weather check completed")
-print("=====WEATHER OUTFIT PICKER=====")
-print("temprature:",temprature)
-print("outfit chosen:",outfit)
-print("raining:", is_raining)
-print("wind breaker needed",needs_windbreaker)
-print("shoes chosen",shoes)
-print("=====================================")
